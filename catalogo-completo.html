@@ -510,10 +510,15 @@
             }
         }
 
-        window.onload = () => { 
+        function iniciarCatalogo() {
+            filterAndSortBooks();
             loadComponents();
-            filterAndSortBooks(); 
-        };
+        }
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', iniciarCatalogo);
+        } else {
+            iniciarCatalogo();
+        }
     </script>
     
     <script data-goatcounter="https://editorajeronimo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>

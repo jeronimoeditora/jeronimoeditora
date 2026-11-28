@@ -421,10 +421,15 @@
             }
         }
 
-        window.onload = () => { 
+        function iniciarProdutos() {
+            renderProducts(productData);
             loadComponents();
-            renderProducts(productData); 
-        };
+        }
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', iniciarProdutos);
+        } else {
+            iniciarProdutos();
+        }
     </script>
 
     <!-- Analytics GoatCounter -->
