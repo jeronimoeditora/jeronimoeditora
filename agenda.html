@@ -244,6 +244,28 @@
                 year: 2026,
                 location: "Centro Pastoral da Arquidiocese de Braga",
                 image: "Imagens/131126.png"
+            },
+            {
+                id: 7,
+                dateStr: "6 de Dezembro de 2026",
+                time: "20h30",
+                dateIso: "2026-12-06T20:30:00",
+                day: 6,
+                month: "Dezembro",
+                year: 2026,
+                location: "Basílica da Estrela, Lisboa",
+                image: "Imagens/061226.png"
+            },
+            {
+                id: 8,
+                dateStr: "18 de Dezembro de 2026",
+                time: "21h15",
+                dateIso: "2026-12-18T21:15:00",
+                day: 18,
+                month: "Dezembro",
+                year: 2026,
+                location: "Cripta da Igreja Matriz de Ermesinde, Porto",
+                image: "Imagens/181226.png"
             }
         ];
 
@@ -256,12 +278,13 @@
             const baseDate = new Date(dateIso);
             let isAllDay = true;
 
-            if (timeStr && timeStr.toLowerCase().includes('h')) {
-                const hours = parseInt(timeStr.replace('h', '').trim());
-                if (!isNaN(hours)) {
-                    baseDate.setHours(hours, 0, 0, 0);
-                    isAllDay = false;
-                }
+            // Aceita "15h", "21h00", "20h30"... (horas e, se existirem, minutos)
+            const match = (timeStr || '').match(/(\d{1,2})\s*h\s*(\d{2})?/i);
+            if (match) {
+                const hours = parseInt(match[1], 10);
+                const minutes = match[2] ? parseInt(match[2], 10) : 0;
+                baseDate.setHours(hours, minutes, 0, 0);
+                isAllDay = false;
             }
 
             if (isAllDay) {
@@ -284,6 +307,12 @@
             return `${y}${m}${day}`;
         }
 
+        // Data e hora "de parede" (sem conversão para UTC): 20261206T203000
+        function formatLocalDateTime(d) {
+            const p = (n) => String(n).padStart(2, '0');
+            return `${d.getFullYear()}${p(d.getMonth() + 1)}${p(d.getDate())}T${p(d.getHours())}${p(d.getMinutes())}00`;
+        }
+
         /* --- INTEGRAÇÃO COM GOOGLE CALENDAR --- */
         function addToGoogleCalendar(title, location, dateIso, timeStr) {
             const timing = parseEventTiming(dateIso, timeStr);
@@ -293,13 +322,13 @@
             if (timing.isAllDay) {
                 datesParam = `${formatDateYYYYMMDD(timing.startDay)}/${formatDateYYYYMMDD(timing.endDay)}`;
             } else {
-                const formatGDate = (d) => d.toISOString().replace(/-|:|\.\d\d\d/g, '');
-                datesParam = `${formatGDate(timing.startDate)}/${formatGDate(timing.endDate)}`;
+                datesParam = `${formatLocalDateTime(timing.startDate)}/${formatLocalDateTime(timing.endDate)}`;
             }
 
             const url = `https://calendar.google.com/calendar/render?action=TEMPLATE` +
                 `&text=${encodeURIComponent(eventTitle)}` +
                 `&dates=${datesParam}` +
+                `&ctz=Europe/Lisbon` +
                 `&location=${encodeURIComponent(location)}` +
                 `&details=${encodeURIComponent('Encontro organizado pela Jerónimo Editora.')}`;
 
@@ -317,23 +346,30 @@
                 dtStartLine = `DTSTART;VALUE=DATE:${formatDateYYYYMMDD(timing.startDay)}`;
                 dtEndLine = `DTEND;VALUE=DATE:${formatDateYYYYMMDD(timing.endDay)}`;
             } else {
-                const formatICSDate = (d) => d.toISOString().replace(/-|:|\.\d\d\d/g, '');
-                dtStartLine = `DTSTART:${formatICSDate(timing.startDate)}`;
-                dtEndLine = `DTEND:${formatICSDate(timing.endDate)}`;
+                // Hora "flutuante" (sem Z): o calendário usa o fuso horário do próprio dispositivo
+                dtStartLine = `DTSTART:${formatLocalDateTime(timing.startDate)}`;
+                dtEndLine = `DTEND:${formatLocalDateTime(timing.endDate)}`;
             }
 
-            const icsData = 
-`BEGIN:VCALENDAR
-VERSION:2.0
-PRODID:-//Jerónimo Editora//Agenda//PT
-BEGIN:VEVENT
-SUMMARY:${eventTitle}
-LOCATION:${location}
-DESCRIPTION:Encontro organizado pela Jerónimo Editora.
-${dtStartLine}
-${dtEndLine}
-END:VEVENT
-END:VCALENDAR`;
+            const escapeICS = (s) => String(s).replace(/\\/g, '\\\\').replace(/,/g, '\\,').replace(/;/g, '\\;');
+            const stamp = new Date().toISOString().replace(/-|:|\.\d\d\d/g, '');
+            const uid = `${dateIso.replace(/\D/g, '')}-${Math.random().toString(36).slice(2, 8)}@editorajeronimo.pt`;
+
+            const icsData = [
+                'BEGIN:VCALENDAR',
+                'VERSION:2.0',
+                'PRODID:-//Jerónimo Editora//Agenda//PT',
+                'BEGIN:VEVENT',
+                `UID:${uid}`,
+                `DTSTAMP:${stamp}`,
+                `SUMMARY:${escapeICS(eventTitle)}`,
+                `LOCATION:${escapeICS(location)}`,
+                'DESCRIPTION:Encontro organizado pela Jerónimo Editora.',
+                dtStartLine,
+                dtEndLine,
+                'END:VEVENT',
+                'END:VCALENDAR'
+            ].join('\r\n');
 
             const blob = new Blob([icsData], { type: 'text/calendar;charset=utf-8;' });
             const link = document.createElement('a');
