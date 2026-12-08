@@ -297,6 +297,8 @@
                 techDetails: { pages: 196, isbn: "978-989-49176-5-2", binding: "Capa Mole (14 x 20 x 1.4 cm)", weight: "0,240 kg" }, 
                 visible: true, 
                 isComingSoon: false,
+                isSuspended: true,
+                suspendedMsg: "Venda online suspensa até 12 de Dezembro",
                 detailsUrl: "detalhes/era-uma-vez-em-roma"
             }
         ];
@@ -334,7 +336,7 @@
         function addToCart(bookId, bookTitle) {
             let cartItems = JSON.parse(localStorage.getItem('cartItems') || '[]');
             const book = bookData.find(b => b.id === bookId);
-            if (!book || book.isComingSoon || book.isSoldOut) return;
+            if (!book || book.isComingSoon || book.isSoldOut || book.isSuspended) return;
             
             const existingIndex = cartItems.findIndex(item => item.id === bookId);
             if (existingIndex > -1) { 
@@ -416,14 +418,14 @@
                 const infoBtnClass = 'text-brand-accent-blue border-2 border-brand-accent-blue hover:bg-brand-accent-blue hover:text-white transition-all duration-200 shadow-sm';
                 
                 // Botão Comprar: Fundo azul padrão, hover em VERDE (hover:bg-brand-buy-hover)
-                const buyBtnClass = (b.isComingSoon || b.isSoldOut)
+                const buyBtnClass = (b.isComingSoon || b.isSoldOut || b.isSuspended)
                     ? 'bg-gray-300 cursor-not-allowed text-gray-500'
                     : b.isPreOrder
                         ? 'bg-brand-gold text-brand-accent-blue hover:bg-brand-gold-dark transition-colors duration-200 shadow-sm'
                         : 'bg-brand-accent-blue text-white hover:bg-brand-buy-hover transition-colors duration-200 shadow-sm';
 
-                const unavailable = b.isComingSoon || b.isSoldOut;
-                const buyBtnContent = `${cartIcon}<span>${b.isSoldOut ? 'Esgotado' : b.isComingSoon ? 'Em breve' : b.isPreOrder ? 'Pré-reservar' : 'Comprar'}</span>`;
+                const unavailable = b.isComingSoon || b.isSoldOut || b.isSuspended;
+                const buyBtnContent = `${cartIcon}<span>${b.isSoldOut ? 'Esgotado' : b.isSuspended ? 'Indisponível' : b.isComingSoon ? 'Em breve' : b.isPreOrder ? 'Pré-reservar' : 'Comprar'}</span>`;
                 const preOrderTag = b.isPreOrder
                     ? `<span class="preorder-tag">Pré-venda · ${b.releaseDate}</span>`
                     : '';
@@ -459,6 +461,7 @@
                             <!-- Cor do preço alterada para Verde Escuro (text-brand-price-green) -->
                             <span class="text-lg md:text-xl font-classic font-extrabold ${b.isComingSoon ? 'text-gray-400' : 'text-brand-price-green'} mt-3 block">${priceDisplay}</span>
                             ${b.isSoldOut ? '<span class="block text-xs font-bold text-brand-accent-red uppercase mt-1">Esgotado</span>' : ''}
+                            ${b.isSuspended ? `<span class="block text-xs font-bold text-brand-accent-red uppercase mt-1">${b.suspendedMsg}</span>` : ''}
                         </div>
                         <div class="flex items-center justify-center mt-5 md:mt-6 border-t pt-4 space-x-2 md:space-x-3">
                             <button class="${buyBtnClass} font-sans font-bold text-sm py-2 px-6 rounded-lg flex items-center justify-center gap-2 h-10 md:h-11 transition-all" ${unavailable ? 'disabled' : ''} onclick="${unavailable ? '' : `addToCart(${b.id}, '${b.title}')`}; event.stopPropagation();">
