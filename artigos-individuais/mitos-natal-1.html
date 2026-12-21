@@ -1,0 +1,1101 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>O Natal é uma Festa Pagã? | Jerónimo Editora</title>
+    
+    <!-- Meta Tags do Open Graph (Facebook, WhatsApp, etc.) -->
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="O Natal é uma Festa Pagã? | Jerónimo Editora">
+    <meta property="og:description" content="Ensaio I da série «Mitos sobre o Natal».">
+    <meta property="og:url" content="https://www.editorajeronimo.pt/artigos-individuais/mitos-natal-1">
+    <meta property="og:image" content="https://www.editorajeronimo.pt/Imagens/23.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:locale" content="pt_PT">
+    <meta property="og:site_name" content="Jerónimo Editora">
+
+    <!-- Meta Tags do Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="O Natal é uma Festa Pagã? | Jerónimo Editora">
+    <meta name="twitter:description" content="Ensaio I da série «Mitos sobre o Natal».">
+    <meta name="twitter:image" content="https://www.editorajeronimo.pt/Imagens/23.png">
+    
+    <link class="favicon" rel="icon" type="image/png" sizes="32x32" href="../Imagens/favicon.png?v=1.0.0">
+    <link class="favicon" rel="icon" type="image/png" sizes="16x16" href="../Imagens/favicon.png?v=1.0.0">
+    <link class="apple-touch-icon" sizes="180x180" href="../Imagens/favicon.png?v=1.0.0">
+    <link class="shortcut icon" href="../Imagens/favicon.png?v=1.0.0">
+    
+    <script>
+        // Remove a extensão .html da barra de endereço para manter o aspeto limpo e profissional
+        if (window.location.pathname.endsWith('.html')) {
+            const cleanUrl = window.location.protocol + "//" + window.location.host + window.location.pathname.replace(/\.html$/, '') + window.location.search + window.location.hash;
+            window.history.replaceState(null, '', cleanUrl);
+        }
+    </script>
+    
+    <script data-goatcounter="https://editorajeronimo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,900&family=Roboto:wght@300;400;500;700;900&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Roboto"', 'sans-serif'], // Menu e rodapé herdam Roboto de forma consistente
+                        inter: ['"Inter"', 'sans-serif'], // Mantemos a Inter para a leitura premium de artigos
+                        serif: ['"Playfair Display"', 'serif'],
+                        classic: ['"Crimson Text"', 'serif'],
+                    },
+                    colors: {
+                        'brand-bg': '#F8F8F8',
+                        'brand-text': '#2d3748',
+                        'brand-accent-red': '#800000',
+                        'brand-accent-blue': '#002147',
+                        'brand-accent-orange': '#e05300',
+                        'brand-gold': '#cfaf5c',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        html, body { 
+            scroll-behavior: auto !important;
+            overflow-x: hidden; 
+            width: 100%; 
+            background-color: #F8F8F8; 
+        }
+        * { box-sizing: border-box; }
+
+        .text-readable-article {
+            line-height: 1.85;
+            letter-spacing: -0.003em;
+            word-spacing: 0.05em;
+            text-align: justify;
+            text-justify: inter-word;
+        }
+
+        .dropcap::first-letter {
+            float: left;
+            font-size: 4rem;
+            line-height: 0.8;
+            padding-top: 4px;
+            padding-right: 8px;
+            padding-left: 2px;
+            color: #e05300;
+            font-weight: 800;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .fade-in { animation: fadeIn 0.8s ease-out forwards; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body class="bg-brand-bg text-brand-text antialiased flex flex-col min-h-screen">
+
+    <div class="fixed top-0 left-0 w-full h-1 bg-gray-200 z-[100] pointer-events-none">
+        <div id="scroll-progress-bar" class="h-full bg-brand-accent-orange transition-all duration-75" style="width: 0%"></div>
+    </div>
+
+    <div id="scroll-percentage" class="fixed bottom-6 right-6 bg-brand-accent-blue text-white text-xs font-bold px-3 py-2 rounded-full shadow-xl z-50 opacity-0 transition-opacity duration-300 pointer-events-none flex items-center gap-1">
+        <i class="fas fa-book-open text-brand-gold"></i> <span id="scroll-percentage-text">0%</span>
+    </div>
+
+    <div id="nav-placeholder"></div>
+
+    <main class="flex-grow pt-28 md:pt-36 pb-16 font-inter">
+        <article class="max-w-4xl mx-auto px-6 fade-in">
+
+            <header class="border-b border-gray-150 pb-8 mb-8 text-center flex flex-col items-center">
+                <span class="text-brand-accent-orange text-xs uppercase font-extrabold tracking-[0.2em] block mb-3 text-center">Apologética e Cultura</span>
+                <h1 class="font-serif text-3xl sm:text-5xl font-bold text-brand-accent-blue leading-tight mb-4 text-center">O Natal é uma Festa Pagã?</h1>
+                
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4 text-sm text-gray-500 font-medium font-sans w-full">
+                    <span class="flex items-center gap-1.5"><i class="far fa-calendar"></i> 16 de Dezembro de 2026</span>
+                    <span class="hidden sm:inline text-gray-300">|</span>
+                    <span class="flex items-center gap-1.5 font-inter">
+                        <i class="far fa-user"></i> Escrito por 
+                        <a href="../sobreHB" class="text-brand-accent-blue hover:text-brand-accent-orange hover:underline font-bold transition-colors">Hugo Bacelo</a>
+                    </span>
+                    <span class="hidden sm:inline text-gray-300">|</span>
+                    <span class="flex items-center gap-1.5"><i class="far fa-clock"></i> <span id="reading-time">10</span> min de leitura</span>
+                </div>
+            </header>
+
+            <div class="w-full h-48 sm:h-72 md:h-96 rounded-2xl overflow-hidden border border-gray-200 shadow-xs relative bg-gray-100 mb-8">
+                <img src="../Imagens/23.png" alt="O Natal é uma Festa Pagã?" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='https://placehold.co/1200x500/002147/cfaf5c?text=O%20Natal%20%C3%A9%20uma%20Festa%20Pag%C3%A3%3F';">
+            </div>
+
+            <div class="text-center mb-8">
+                <p class="text-sm md:text-base italic text-gray-500 leading-relaxed max-w-2xl mx-auto text-center font-classic">Ensaio I da série «Mitos sobre o Natal».</p>
+            </div>
+
+            <!-- Leitor áudio do artigo (voz do navegador, pt-PT) -->
+            <div id="audio-player" class="max-w-xl mx-auto mb-10 flex items-center gap-3 sm:gap-4 bg-white border border-gray-200 rounded-full shadow-xs px-4 py-2.5">
+                <button id="audio-play-btn" type="button" aria-label="Ouvir o artigo" class="w-10 h-10 flex-shrink-0 rounded-full bg-brand-accent-blue text-brand-gold flex items-center justify-center hover:bg-brand-accent-orange hover:text-white transition-colors">
+                    <i id="audio-play-icon" class="fas fa-play text-sm ml-0.5"></i>
+                </button>
+                <div class="flex-1 min-w-0">
+                    <div id="audio-status" class="text-xs font-bold text-brand-accent-blue uppercase tracking-wider truncate">Ouvir o artigo</div>
+                    <input id="audio-progress" type="range" min="0" max="1" value="0" step="1" aria-label="Progresso da leitura" class="w-full h-1 accent-brand-accent-orange cursor-pointer">
+                </div>
+                <label class="sr-only" for="audio-speed">Velocidade</label>
+                <select id="audio-speed" class="text-xs font-bold text-brand-accent-blue bg-transparent border border-gray-200 rounded-full px-2 py-1 cursor-pointer">
+                    <option value="0.85">0,85x</option>
+                    <option value="1" selected>1x</option>
+                    <option value="1.15">1,15x</option>
+                    <option value="1.3">1,3x</option>
+                </select>
+            </div>
+
+            <div id="article-content" class="text-readable-article text-base sm:text-lg text-gray-700 space-y-6 max-w-3xl mx-auto text-justify">
+
+                <h3 class="font-serif text-xl sm:text-2xl font-bold text-brand-accent-blue pt-4 block text-center">
+                    <span>1. Todos os Dezembros, a mesma história</span>
+                </h3>
+
+                <p class="dropcap">
+                    Todos os anos, por esta altura, regressa a mesma notícia, sempre apresentada como revelação recente: o Natal foi roubado aos pagãos. Segundo a versão corrente, a Igreja apoderou-se das Saturnais, ou do aniversário de Mitra, ou da festa do Sol Invicto, pôs um Menino numa manjedoura por cima e esperou que ninguém reparasse.
+                </p>
+
+                <p>
+                    A suspeita tem uma história que ajuda a avaliá-la. O historiador Tom Holland, que não escreve como crente, mostra que ela nasce entre os Puritanos Ingleses. Para eles, os festins, os jogos de dados e a licença que acompanhavam o Natal pareciam as Saturnais com outro nome, uma festa de Ceres ou de Baco com verniz Cristão. A impressão juntava-se a outra convicção Protestante, a de que os Católicos, na sua astúcia, tinham sido sempre demasiado dispostos a transigir com os restos da idolatria. Segundo Weidenkopf, os Puritanos chamavam ao Natal «<i>Foolstide</i>» (em Português, algo como «a Quadra dos Tolos»), e Barber recorda que o Parlamento Inglês aboliu os dias santos em 1647, o Natal incluído, e que as colónias de Plymouth e de Massachusetts o proibiram a partir de 1659.
+                </p>
+
+                <p>
+                    Hoje a mesma desconfiança já não visa apenas o Catolicismo, mas o Cristianismo inteiro, nota Holland. Alimentou <i>O Código Da Vinci</i>, onde um personagem afirma que Mitra, apresentado como Filho de Deus e Luz do Mundo, nasceu a 25 de Dezembro, e tornou-se lugar-comum dos <i>memes</i> ateus.
+                </p>
+
+                <p>
+                    Saber de onde vem uma ideia explica porque circula, mas deixa em aberto se é verdadeira. Para decidir, é preciso olhar para os factos, e é isso que se faz nas linhas seguintes.
+                </p>
+
+                <h3 class="font-serif text-xl sm:text-2xl font-bold text-brand-accent-blue pt-4 block text-center">
+                    <span>2. O que é preciso provar</span>
+                </h3>
+
+                <p>
+                    Convém começar por conceder o que é verdade. Havia festas de Inverno muito antes de haver Natal. Holland recorda que Stonehenge está alinhado com o movimento do Sol e que os ossos de porcos e de gado deixados no povoado vizinho sugerem que o solstício de Inverno era, para os seus construtores, tempo de banquete. Recorda também que Beda registou que os Anglo-Saxões celebravam a 24 de Dezembro a sua maior festa anual, antes de se converterem, e que isso não lhe causava perplexidade alguma. Para Beda, a história girava em torno de um único eixo, a Encarnação, e as festas de Inverno dos pagãos tinham sido uma antecipação tacteante do milagre supremo, a entrada da verdadeira Luz nas trevas.
+                </p>
+
+                <p>
+                    Admitido o facto, falta saber o que ele prova. Joe Heschmeyer propõe três perguntas para qualquer afirmação do tipo «isto vem do paganismo». A primeira: de que pagãos se fala? «Paganismo» nunca foi uma religião nem um calendário únicos, mas o nome geral que os primeiros Cristãos davam a quem não era Cristão, tal como quem vive num país pode chamar «estrangeiros» a toda a gente de fora, como se todos comessem o mesmo e celebrassem o mesmo Ano Novo. As grandes festas Escandinavas do solstício, por exemplo, pouco dizem a um Cristianismo que se espalhou, nos primeiros séculos, por regiões temperadas do Mediterrâneo. A segunda pergunta: quando começou a prática e quando a teriam adoptado os Cristãos? A terceira: que fontes o confirmam? Jimmy Akin resume o método em duas exigências: para sustentar que o Natal vem de uma festa pagã, é preciso identificar a festa que ele teria substituído e mostrar que era essa a intenção dos Cristãos que o instituíram.
+                </p>
+
+                <p>
+                    Há ainda dois motivos para desconfiar da tese à partida. O primeiro é o calendário. Segundo Heschmeyer, os Romanos tinham tantas festas que qualquer data escolhida pelos Cristãos cairia perto de alguma delas. Se tivessem optado por meados de Abril, por exemplo, teriam dado de cheio nas Fordicídias, em que se sacrificava uma vaca prenhe, ligada a Júpiter, e com um pouco de imaginação alguém diria que o Natal copiava essa festa. O segundo motivo é a atitude da Igreja antiga. Hans Hillerbrand, na <i>Britannica</i>, observa que a tese pressupõe uma despreocupada disposição da Igreja para se apropriar de uma festa pagã, numa altura em que ela estava empenhada em distinguir-se categoricamente das crenças e das práticas pagãs.
+                </p>
+
+                <h3 class="font-serif text-xl sm:text-2xl font-bold text-brand-accent-blue pt-4 block text-center">
+                    <span>3. Em que dia nasceu Jesus?</span>
+                </h3>
+
+                <p>
+                    A resposta honesta é que não o sabemos. Akin recorda que os Evangelhos não dão o dia nem sequer o ano do nascimento. Num tempo em que fazer um livro custava uma fortuna, os evangelistas registaram apenas o que consideraram mais importante. Akin nota ainda que celebrar aniversários não é um universal humano, e que a cultura Judaica foi sempre ambivalente em relação a eles: alguns rabinos consideravam-nos costume Gentio ou idolátrico, porque o único aniversário celebrado na Torá é o do Faraó (Gn 40,20) e o único do Novo Testamento é o de Herodes Antipas, que termina com a morte de João Baptista (Mt 14,1-12). Orígenes chega a dizer, por volta de 241, que nenhum santo celebra o dia do seu nascimento e que só os pecadores se alegram com ele. Por isso o argumento de que os primeiros Cristãos «certamente» guardariam o dia, a partir da memória de Maria, não convence.
+                </p>
+
+                <p>
+                    Daqui decorre que a Igreja nunca ensinou que Jesus nasceu a 25 de Dezembro. Celebra-o nesse dia, o que é diferente de afirmar que foi nesse dia que aconteceu. Akin dá o exemplo de Santo Ambrósio, cuja memória cai a 7 de Dezembro, embora ele tenha morrido a 4 de Abril, e acrescenta que nenhum documento do magistério fixa a data como ensinamento.
+                </p>
+
+                <p>
+                    Também não é possível deduzi-la dos primeiros capítulos de Lucas, embora haja quem o tente. Akin enumera os pressupostos que o cálculo exigiria: saber a que turno do ano pertencia o serviço de Zacarias, que Isabel concebeu logo ao regresso dele, que o anjo apareceu a Maria exactamente seis meses depois (Lucas diz «no sexto mês») e que a gestação durou nove meses certos, quando a duração média varia em cerca de cinco semanas. Barber acrescenta que não sabemos como se alternavam os turnos sacerdotais, porque os Judeus acrescentavam por vezes um mês ao calendário sem que saibamos como nem quando, e desfaz o cálculo mais antigo, o de João Crisóstomo em 386, que fazia de Zacarias o sumo sacerdote a servir no Dia da Expiação, em pleno Outono. Zacarias fazia o serviço quotidiano do templo, e a ideia vem do <i>Protoevangelho de Tiago</i>, do fim do século II, e não de uma memória antiga sobre a época do ano. Sobre os pastores no campo, outro argumento frequente, falaremos no Ensaio III.
+                </p>
+
+                <h3 class="font-serif text-xl sm:text-2xl font-bold text-brand-accent-blue pt-4 block text-center">
+                    <span>4. Os suspeitos do costume</span>
+                </h3>
+
+                <p>
+                    <b>As Saturnais.</b> São o primeiro suspeito por uma razão compreensível. Holland descreve-as como a festa de Saturno, a 17 de Dezembro, a que se seguia uma semana de folia: jogava-se, davam-se presentes, os senhores serviam os escravos, nomeavam-se «senhores da desordem» para presidir aos festejos. Há, portanto, banquetes e presentes de um lado e do outro. O problema começa depois da semelhança.
+                </p>
+
+                <p>
+                    O primeiro problema é a data. Segundo Akin e Barber, a festa decorria de 17 a 23 de Dezembro, e a obra de North, citada por Holland, fala do seu fim a 24. Em qualquer dos casos, terminava antes do dia 25. Heschmeyer lembra que, segundo Macróbio, a festa foi passando de um dia para vários e que no dia 23 havia as <i>Sigillaria</i>, em que se davam bonecos de barro às crianças. Quem quisesse substituir as Saturnais por uma festa Cristã escolheria uma data que as cobrisse ou as concluísse, e o último dia das Saturnais fica a dois dias do Natal, sem sobreposição alguma. David Gwynn, historiador citado por Heschmeyer, observa que a maioria dos estudiosos actuais hesita em aceitar uma ligação estreita entre as Saturnais e o Natal Cristão.
+                </p>
+
+                <p>
+                    O segundo problema é o carácter da festa. Heschmeyer cita uma obra de Luciano, do século II, em que Saturno descreve o que preside durante a sua semana: os negócios suspensos, bebida e embriaguez, barulho, jogos de dados, a eleição de reis, banquetes para os escravos, canto de homens nus e mergulhos em água gelada. Quem ouvisse isto, comenta Heschmeyer, não pensaria no Natal.
+                </p>
+
+                <p>
+                    O que fica de comum é o que qualquer festa tem: comida e presentes. Akin lembra que dar presentes é um universal humano, também presente em Israel, onde na festa de Purim se trocavam porções de comida. Heschmeyer acrescenta que nem é preciso ir a Roma para explicar banquetes de Inverno ou presentes de nascimento. O Evangelho de João fala de uma festa em pleno Inverno, a da Dedicação (Jo 10,22), Mateus fala de presentes oferecidos ao Menino (Mt 2,11), e Jesus pergunta aos ouvintes se não sabem dar coisas boas aos filhos (Mt 7,11). Com semelhanças tão genéricas, brinca Heschmeyer, poder-se-ia dizer que as Saturnais copiaram a festa Judaica de Hanucá, que também dura oito dias no Inverno.
+                </p>
+
+                <p>
+                    Barber admite um ponto. Na Idade Média, certos elementos das Saturnais parecem ter-se prolongado no Natal de modos pouco adequados: em algumas cidades Cristãs, um «rapaz-bispo» vestia os trajes de bispo e presidia a certas actividades, o que recorda os senhores que serviam os escravos. O costume é Medieval e nada esclarece sobre a escolha da data nos séculos III e IV.
+                </p>
+
+                <p>
+                    <b>Mitra.</b> A alegação de que Mitra nasceu a 25 de Dezembro é a mais repetida e a menos fundamentada. Holland afirma que não há prova alguma de que o nascimento de Mitra se celebrasse nesse dia. A confusão terá nascido de um duplo equívoco: Mitra tinha entre os seus títulos o de <i>Sol Invictus</i>, e um almanaque de meados do século IV parece assinalar a 25 de Dezembro o aniversário de um outro Sol Invictus. Heschmeyer acrescenta, com Tim O'Neill, um ateu, que o argumento nem sequer identifica de que deus fala: os defensores falam ora de Mitras, o deus Romano, ora de Mitra, o deus Persa, e ainda existe um Mitra menor no panteão Indiano. Raramente se preocupam em dizer qual deles teria nascido de uma virgem, numa gruta, na presença de pastores. O então Cardeal Ratzinger resume o estado actual da questão: as teorias segundo as quais o 25 de Dezembro foi instituído como contraposição ao mito de Mitra, ou como resposta Cristã ao culto do Sol vitorioso promovido pelos imperadores Romanos no século III numa tentativa de criar uma religião nova, «hoje, tais teorias já não são sustentáveis» (<i>Introdução ao Espírito da Liturgia</i>, Paulinas, 2001, p. 81).
+                </p>
+
+                <p>
+                    <b>O Sol Invicto.</b> É o candidato mais sério, porque o dia 25 de Dezembro lhe pertence de facto. Convém por isso ver com atenção o que as fontes dizem e o que não dizem.
+                </p>
+
+                <p>
+                    O documento é o Cronógrafo de 354 (ou 336), um almanaque ilustrado feito para um rico Cristão de Roma. Weidenkopf recorda que ele é a única fonte documental para esta data, e que o culto do Sol Invicto, introduzido pelo imperador Aureliano em 274, não tinha uma festa anual associada. Segundo Akin, nesse documento, o calendário civil regista a 25 de Dezembro o «aniversário do Invicto», com jogos e trinta corridas, e a lista dos aniversários dos mártires regista no mesmo dia o nascimento de Cristo em Belém da Judeia. Barber chama-lhe a referência incontestável mais antiga ao Natal em 25 de Dezembro.
+                </p>
+
+                <p>
+                    Nada disto prova que o Natal tenha sido posto para rivalizar com o Sol. Primeiro, a entrada nem sequer nomeia o deus. Heschmeyer explica que <i>invictus</i> era um epíteto vulgar de deuses e até de imperadores, de modo que, mesmo supondo que se trata do Sol, a leitura não é obrigatória. Segundo, essa entrada é a primeira menção que temos desta festa, e vem no mesmo documento que regista o Natal. Akin observa que, se as duas festas coincidiam, o Natal pode ter sido a base da festa do Sol, ou o contrário, ou ter havido simples coincidência, e quem queira sustentar a primeira hipótese precisa de provas. Barber, apoiado em Steven Hijmans, conclui que não há evidência concreta de que o 25 de Dezembro estivesse ligado a um deus do Sol antes do Cronógrafo, muito depois da morte de Aureliano em 275, e que a ideia da grande popularidade do Sol Invicto parece assentar mais na imaginação de escritores do século XIX do que em fontes verificáveis. Heschmeyer lembra ainda, com Hijmans, que os pagãos também copiavam os Cristãos, algo que se subestima.
+                </p>
+
+                <p>
+                    Terceiro, o Sol não era um deus central do panteão Romano. Segundo Hijmans, citado por Heschmeyer, as grandes festas do Sol caíam noutros dias, e a principal era a de 22 de Outubro, quando o próprio Cronógrafo regista 36 corridas de carros, contra as 30 do dia 25 de Dezembro. Se os Cristãos quisessem fazer concorrência ao Sol, argumenta Heschmeyer, escolheriam essa data e não um dia sem tradição. Por fim, Akin sublinha um silêncio: se os Cristãos quisessem subverter uma festa pagã, seria de esperar que os Padres escrevessem algo como «ofereçamos uma celebração alternativa», e não escrevem. Os Padres que celebravam o 25 de Dezembro estavam convencidos de que era essa a data em que Jesus nascera.
+                </p>
+
+                <p>
+                    <b>O «Escritor Sírio».</b> Os defensores da tese têm, porém, um argumento que parece fechar o caso. Hutton cita um escritor Cristão a que chama «Scriptor Syrus», que situa no fim do século IV. Segundo esse texto, o dia 25 era o aniversário do Sol e tanto Cristãos como pagãos tomavam parte nas celebrações. Por isso, quando os doutores da Igreja repararam que os Cristãos tinham inclinação para essa festa, decidiram em conselho que nesse dia se solenizasse a verdadeira Natividade. Seria uma confissão antiga, e do lado Cristão.
+                </p>
+
+                <p>
+                    Holland mostra que o texto vale menos do que parece. O «Escritor Sírio» é um escriba Medieval anónimo, do século XII, que anotou um manuscrito de um bispo local, e o nome com que ficou conhecido vem de uma edição do século XIX, mais de um milénio depois da data que os críticos lhe atribuem. Segundo Holland, a nota procurava explicar porque os Cristãos de Roma celebravam o nascimento de Cristo em data diferente da dos Cristãos do Oriente, e o escriba dava por certo que a data certa era a sua. O seu grande problema é ser muito tardio e não testemunhar o que realmente se passou. Weidenkopf resume o estado da questão: nenhum escrito antigo, Cristão ou pagão, liga a escolha de 25 de Dezembro às Saturnais ou ao Sol Invicto.
+                </p>
+
+                <p>
+                    <b>Os deuses copiados.</b> Há por fim uma variante radical: o próprio Jesus seria um mito decalcado de deuses pagãos, e a data de 25 de Dezembro seria a prova. Barber examina-a a propósito de D. M. Murdock, que escrevia como «Acharya S.» e afirma que Dioniso nasceu de uma virgem a 25 de Dezembro e foi deitado numa manjedoura. Barber responde que não existe nenhum relato antigo do nascimento de Dioniso que o ponha numa manjedoura, que várias histórias pagãs parecidas com os Evangelhos são posteriores ao Novo Testamento, e que, onde há semelhanças, elas falham no ponto central, porque a concepção de Jesus é virginal, sem acto físico algum. Acrescenta que as provas da existência histórica de Jesus são muito anteriores à primeira fonte que fixa o dia 25, pelo que a escolha desse dia nada prova contra ela.
+                </p>
+
+                <h3 class="font-serif text-xl sm:text-2xl font-bold text-brand-accent-blue pt-4 block text-center">
+                    <span>5. Porquê o 25 de Dezembro?</span>
+                </h3>
+
+                <p>
+                    Se nenhuma festa pagã se deixa apontar como alvo, resta explicar de onde vem a data. Barber distingue duas respostas habituais: a «Teoria da História das Religiões», segundo a qual o dia foi escolhido para contrapor um dia santo pagão, e a «Teoria do Cálculo», segundo a qual a data surgiu de cômputos Cristãos. Ele próprio conclui que as duas não são inteiramente incompatíveis. Vejamos primeiro o que os testemunhos mostram.
+                </p>
+
+                <p>
+                    <b>Os testemunhos mais antigos.</b> Os primeiros Cristãos não transmitiram uma tradição unânime. Clemente de Alexandria, por volta de 194, refere várias datas que ouviu propor, segundo o calendário Egípcio, e nenhuma equivale a 25 de Dezembro. Barber destaca uma delas, que pode ler-se como 6 de Janeiro, mas que Clemente refere a propósito de hereges, os seguidores de Basilides, que nesse dia celebravam o baptismo de Jesus.
+                </p>
+
+                <p>
+                    O primeiro registo do nascimento a 25 de Dezembro, segundo Akin, é o Comentário a Daniel atribuído a Hipólito de Roma, por volta de 204, que o situa «oito dias antes das calendas de Janeiro». Precederia em setenta anos o culto do Sol Invicto de Aureliano. Barber é mais prudente. A data aparece em cinco de seis manuscritos, incluindo o mais antigo, mas a autoria e o texto são debatidos, e numa versão o comentário traz duas datas, 2 de Abril e 25 de Dezembro. Tanto pode ter sido Dezembro acrescentado depois, como pode ser Abril a concepção e Dezembro o nascimento. Hillerbrand, citado por Heschmeyer, dá como primeiro a identificar o 25 de Dezembro Júlio Africano, em 221, ao passo que Barber só vê em Africano a concepção a 25 de Março, de onde se deduz Dezembro nove meses depois. Seja qual for a leitura, a data aparece antes de qualquer testemunho da festa do Sol a 25 de Dezembro. Depois vêm testemunhos inequívocos: o Natal Romano de 336, o Cronógrafo, São João Crisóstomo, que em 386 anuncia o Natal para dali a cinco dias, e Santo Agostinho, que escreve que, segundo a tradição, Jesus nasceu a 25 de Dezembro (<i>A Trindade</i> IV, 5, 9).
+                </p>
+
+                <p>
+                    <b>O 25 de Março.</b> Quase todos os testemunhos antigos convergem numa outra data. Ratzinger vê nela o ponto de partida. Tertuliano pressupõe, apoiando-se numa tradição que presume conhecida, que Cristo morreu na cruz a 25 de Março, e na Gália esse dia manteve-se como data fixa da Páscoa até ao século VI. Barber lembra que Tertuliano e o <i>Canon</i> atribuído a Hipólito concordam em pôr a Crucificação nesse dia (no <i>Canon</i>, do ano 29) e que Júlio Africano punha nele a Ressurreição, em 31, e também a concepção de Jesus.
+                </p>
+
+                <p>
+                    Para perceber porquê, é preciso seguir o raciocínio. Segundo Barber, Africano e outros pensavam que Deus tinha criado o Sol a 25 de Março, equinócio da Primavera, porque o Génesis diz que os astros foram feitos para «separar o dia da noite» (Gn 1,14), e presumia-se que Deus os separara em partes iguais, como acontece no equinócio. Um texto Africano de 243, citado por Ratzinger, calcula de modo particular: se o Sol foi criado no quarto dia da criação, esse dia é 28 de Março, e o nascimento de Cristo, como nascer do verdadeiro Sol da História, deveria coincidir com ele. A ideia que prevalece é a de que a concepção de Jesus, começo terreno de uma nova criação, devia coincidir com a criação do Sol, e nove meses depois fica o 25 de Dezembro. Para Ratzinger, o que terá sido decisivo foi a relação entre a Criação e a Cruz e entre a Criação e a Concepção de Cristo: eram datas que, referindo-se à «hora de Jesus», envolviam o próprio Cosmos e o mostravam como pré-anúncio de Cristo, primogénito da criação (Cl 1,15).
+                </p>
+
+                <p>
+                    O mesmo esquema explica o 24 de Junho. Lucas põe a concepção de João Baptista seis meses antes da de Jesus (Lc 1,26), de modo que o nascimento de João cai junto ao solstício de Verão, quando os dias começam a diminuir, e o de Jesus junto ao solstício de Inverno, quando começam a crescer. Ratzinger e Barber ligam-no à frase de João Baptista: «É necessário que Ele cresça e que eu diminua» (Jo 3,30). Ratzinger acrescenta que esta estrutura é puramente Cristã, sem modelo evidente no Antigo Testamento.
+                </p>
+
+                <p>
+                    Os autores procuram, ainda assim, um eco Judaico. Holland fala de rabinos e Padres que partilhavam a convicção de uma simetria essencial entre a criação e a salvação. Barber cita a tradição Talmúdica de que grandes figuras, como Moisés, teriam morrido no dia do seu aniversário, e de que os patriarcas teriam nascido e morrido no mês da criação do mundo, mas lembra que o Talmude é de cerca de 500, séculos depois, pelo que não se sabe se os Cristãos dependeram dela. Weidenkopf diz que na tradição Judaica o 25 de Março era a data do sacrifício de Isaac e o primeiro dia da criação. Barber observa ainda que os cálculos do Chronicon nem sempre se alinham com a Bíblia, o que mostra que a matemática não foi o único factor na escolha das datas.
+                </p>
+
+                <p>
+                    <b>A Luz e o Solstício.</b> Falta saber porque se ligava a concepção ao Sol e o nascimento ao solstício. A resposta está na Escritura. O Novo Testamento aplica a Jesus imagens do Sol e da luz: «a aurora do alto» (Lc 1,78), «a luz do mundo» (Jo 8,12), o rosto «como o sol quando brilha» (Ap 1,16). Lido à luz do Antigo Testamento, Ml 3,20 prometia o nascimento do «sol de justiça» para os que temem o nome do Senhor. Ratzinger acrescenta que o Sl 18(19), em que o sol sai como um esposo do seu tálamo, se tornou o salmo do Natal para a Igreja antiga. O calendário ajudava: segundo Akin e Barber, no calendário Romano antigo o 25 de Março era o equinócio da Primavera e o 25 de Dezembro o solstício de Inverno, quando a luz do dia começa a crescer.
+                </p>
+
+                <p>
+                    Barber conclui que, ao celebrar o nascimento nesta data, os Cristãos faziam uma declaração: o sentido da criação encontra-se em Cristo, e as interpretações pagãs do universo falham. Ratzinger diz que o desafio do culto do Sol pôde ser assumido e integrado na teologia das festas, e cita São Jerónimo, que num sermão de Natal fazia do calendário um argumento (a partir de hoje as trevas diminuem), e Santo Agostinho, que dizia aos fiéis de Hipona que não é o Sol visível que lhes consagra o dia, mas o seu Criador invisível.
+                </p>
+
+                <p>
+                    <b>Uma tese que já foi comum entre Católicos.</b> Até há poucas décadas, também autores Católicos davam como adquirido que o Natal fora instituído contra o culto do Sol. Um exemplo Português é Luís Ribeiro de Oliveira, numa conferência de 1990 publicada em 2018 pelo Secretariado Nacional de Liturgia. Segundo ele, o 25 de Dezembro era em Roma a festa do <i>Natalis Solis Invicti</i>, e a Igreja adoptou o dia para imunizar os fiéis contra as práticas pagãs e exprimir a sua fé no único Redentor. O autor junta-lhe o cálculo pelos equinócios e solstícios e considera segura a celebração Romana de 336. A parte do cálculo e a data de 336 mantêm-se, a tese central foi entretanto ultrapassada. Em 2000, Ratzinger declarou insustentáveis as teorias do culto de Mitra e do culto imperial do Sol. Heschmeyer e Akin, apoiados em Hijmans, mostram que as festas do Sol estavam noutras datas e que a entrada de 354 nem nomeia o deus, e Weidenkopf (2025) recorda que nenhum escrito antigo liga a escolha de 25 de Dezembro ao Sol Invicto ou às Saturnais. Barber (2026) sublinha que as peças da data já estavam estabelecidas no final do século III, antes de haver provas de uma festa do deus do Sol a esse dia, e admite que a influência possa até ter corrido em sentido inverso, embora reconheça que o simbolismo do solstício se prestava a mal-entendidos, como se verá.
+                </p>
+
+                <p>
+                    <b>E o 6 de Janeiro?</b> Quanto à outra data, mesmo os autores recentes concedem algo. Durante muito tempo, o Oriente celebrou o nascimento de Cristo a 6 de Janeiro, como mostram o relato da peregrina Egéria sobre Jerusalém e o bispo Epifânio de Chipre, e a Igreja Arménia ainda o faz. Ratzinger admite que a festa Oriental terá sido resposta a uma festa pagã de «nascimento de deuses» em Alexandria. Ribeiro de Oliveira concretiza essa festa: Santo Epifânio refere que, na noite de 5 para 6 de Janeiro, em várias cidades do Egipto e da Arábia, os pagãos celebravam o nascimento do deus Aion, gerado pela virgem Koré, festa que o autor liga ao solstício de Inverno e à identificação de Aion e de Dioniso com o Sol. Junta uma segunda causa: já Clemente de Alexandria fala de Gnósticos que festejavam o baptismo de Jesus por esses dias, e a festa da Grande Igreja terá surgido, em parte, como reacção a essa.
+                </p>
+
+                <h3 class="font-serif text-xl sm:text-2xl font-bold text-brand-accent-blue pt-4 block text-center">
+                    <span>6. E se houvesse influência?</span>
+                </h3>
+
+                <p>
+                    Suponhamos que alguém demonstrava que existia uma festa pagã a 25 de Dezembro e que os Cristãos o sabiam. Que se seguiria? Akin responde com a lógica mais simples: celebrar o nascimento de Cristo é bom, e subverter o paganismo também, de modo que, se os primeiros Cristãos fizeram as duas coisas, qual é o problema? Mais fundo, é a falácia genética, a de julgar uma coisa pela sua origem e não pelas qualidades que tem. Akin dá o exemplo do Grego: foi inventado por pagãos, os Cristãos usaram-no para anunciar o Evangelho, e ninguém conclui daí que a língua Grega seja um mal. O mesmo vale para o visco, o azevinho, os cânticos e as prendas: se são uma boa ideia, podem usar-se, mesmo que outros os tenham tido primeiro.
+                </p>
+
+                <p>
+                    Heschmeyer dá uma razão mais precisa para não confundir as coisas. O princípio de Dt 12,30 proíbe adorar o Deus verdadeiro com as práticas idolátricas das nações, e aplica-se ao culto de ídolos. Celebrar Cristo num dia que fora de outra festa fica fora dele, porque ninguém faz de Deus um ídolo nem lhe oferece sacrifícios humanos. Heschmeyer dá o exemplo do 1.º de Maio: quando os Comunistas fizeram dele o dia do trabalho, a Igreja respondeu com a festa de São José Operário, sem aceitar o Comunismo, para dizer algo de bom sobre a dignidade do trabalhador.
+                </p>
+
+                <p>
+                    Jonathan Pageau dá dois argumentos que vão ao fundo da questão. O primeiro é o do Templo: a estrutura de três partes, os sacrifícios e a arca que Moisés recebeu têm paralelos noutras culturas, e ninguém chama pagão ao culto revelado. Noutro vídeo, sobre a árvore de Natal, Pageau desloca a pergunta. Em qualquer época há muitas variações possíveis de costumes, e o que importa saber é o que faz que alguns sejam escolhidos e conservados e outros não. Dá o exemplo de brindar com os copos: diz-se que o gesto vem de uma época em que se misturava o álcool para que ninguém envenenasse o outro, mas o costume sobreviveu porque cabe numa lógica de comunhão, que o transforma numa versão elaborada de um abraço. Do mesmo modo, a pergunta decisiva sobre o que os Cristãos escolheram dos costumes que já existiam é que sentido servem, e não de onde vêm. Na Q&A de 2023, Pageau acrescenta que o solstício foi criado por Deus, e que a natureza pode apontar para o seu Criador.
+                </p>
+
+                <p>
+                    Barber lembra que a Bíblia já faz isto: usa «El», nome que era de deuses pagãos, para o Deus de Israel (Jb 36,26; Sl 102,25), e os Cristãos adoptaram a aliança de casamento, que vem da cultura Greco-Romana. São Justino falava de «sementes de verdade» nos escritores pagãos, e Newman enumera o incenso, as lâmpadas, a água benta, os dias santos e o anel nupcial como práticas de origem pagã que a Igreja santificou ao adoptá-las, ainda que exigisse que fossem purificadas e acolhidas com espírito crítico. Até Ribeiro de Oliveira, que admite a adopção do dia do Sol, diz a propósito da Epifania que a Igreja «não teve receio de se apropriar dos despojos do paganismo», sem decalcar o culto das religiões Helenistas e dando às formas antigas um sentido novo.
+                </p>
+
+                <p>
+                    A Igreja conhecia o risco. Barber cita Leão Magno, que no século V censura quem, ao subir os degraus de São Pedro, se voltava para o sol nascente e se curvava diante dele (Sermão 27, 4), e quem julgava que a festa devia a sua grandeza ao nascimento do «novo sol» e não ao de Cristo (Sermão 22, 6). Escolher uma data de importância cósmica era uma afirmação audaz, e podia ser mal interpretada. Por isso Barber diz que, na chamada «guerra ao Natal», foi a Igreja que disparou o primeiro tiro, ao proclamar que a história do mundo se resume em Cristo. A liturgia Bizantina diz o mesmo em oração, num tropário que Pageau cita: o nascimento de Cristo fez brilhar no mundo a luz da sabedoria, e por ela os que adoravam os astros aprenderam de uma estrela a adorá-Lo, Sol de justiça (tradução livre). Cristo reordena o mundo, sem o apagar.
+                </p>
+
+                <p>
+                    Resta o que Holland diz no fim do seu artigo: os banquetes, as prendas e o alívio dos pobres recebem no Natal um sentido próprio, que vem de uma narrativa específica, a do nascimento do Filho de Deus entre a pobreza e o perigo. Figuras como o Pai Natal ou Scrooge perduram porque vão no sentido dessa narrativa. Para Holland, o Natal é uma festa inteiramente Cristã. Os costumes, a começar pela árvore e pelo Pai Natal, são tema do próximo ensaio.
+                </p>
+
+            </div>
+
+            <!-- Cartão Biográfico do Autor -->
+            <div id="author-section" class="flex flex-col sm:flex-row items-center sm:items-start gap-5 bg-white p-6 rounded-2xl border border-gray-100 shadow-xs max-w-3xl mx-auto my-12 text-center sm:text-left">
+                <div class="w-16 h-16 rounded-full border-2 border-brand-accent-orange overflow-hidden flex-shrink-0">
+                    <a href="../sobreHB" class="block w-full h-full">
+                        <img src="../Imagens/hugobacelo.png" alt="Hugo Bacelo" class="w-full h-full object-cover hover:scale-105 transition-transform" onerror="this.onerror=null; this.src='https://placehold.co/100x100/002147/cfaf5c?text=HB';">
+                    </a>
+                </div>
+                <div class="flex flex-col items-center sm:items-start gap-1">
+                    <span class="text-[10px] text-gray-400 font-sans font-bold uppercase tracking-wider block leading-none">Autor:</span>
+                    <h4 class="font-serif text-xl font-bold text-brand-accent-blue mb-2 leading-tight">
+                        <a href="../sobreHB" class="hover:text-brand-accent-orange transition-colors">Hugo Bacelo</a>
+                    </h4>
+                    <a href="../sobreHB" class="inline-block px-5 py-2.5 bg-brand-accent-orange text-white hover:bg-brand-accent-blue rounded-xl transition-all font-sans font-bold text-xs uppercase tracking-wider text-center shadow-xs hover:-translate-y-0.5 active:translate-y-0 mt-1">
+                        Ver Mais <i class="fas fa-chevron-right ml-1 text-[9px]"></i>
+                    </a>
+                </div>
+            </div>
+
+            <section id="fontes-section" class="mt-12 pt-6 border-t border-gray-150 text-justify">
+                <h4 class="font-serif text-lg font-bold text-brand-accent-blue mb-4 text-justify">Fontes</h4>
+                <ul class="list-disc pl-5 text-sm text-gray-500 space-y-2 font-inter text-justify">
+                    <li>AKIN, Jimmy. «Was Jesus Born December 25th». Catholic Answers, 2018. «A Very Pagan Christmas», Catholic Answers Focus, 2021.</li>
+                    <li>BARBER, Michael Patrick. O Verdadeiro Significado do Natal. Jerónimo Editora, 2026, caps. 10 a 12.</li>
+                    <li>HESCHMEYER, Joe. «Christmas Is Pagan REBUTTED» e «"A Very Pagan Christmas" (Shameless Rebuttal)», Shameless Popery.</li>
+                    <li>HOLLAND, Tom. «The Myth of "Pagan" Christmas». UnHerd, 25 de Dezembro de 2020.</li>
+                    <li>OLIVEIRA, Luís Ribeiro de. «O Natal e a Epifania Através dos Tempos», in A Celebração do Mistério do Natal. Secretariado Nacional de Liturgia, 2018, pp. 129-149.</li>
+                    <li>PAGEAU, Jonathan. «How Christmas Reorganizes the Gods» (2021); «Symbolism of the Christmas Tree» (2018); «Q&A Clip: To People Who Think Christmas Is Pagan» (2023), The Symbolic World.</li>
+                    <li>RATZINGER, Joseph. Introdução ao Espírito da Liturgia. Paulinas, 2001, pp. 79-82.</li>
+                    <li>WEIDENKOPF, Steve. «A Christmas Baptism of the Winter Solstice?». Catholic Answers, 2025.</li>
+                </ul>
+            </section>
+
+            <!-- Botões de Navegação -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 my-12 border-t border-b border-gray-150 py-8 font-inter text-xs uppercase tracking-wider font-bold">
+                <a href="../artigos-geral" class="w-full sm:w-auto px-6 py-3.5 bg-brand-accent-blue text-white hover:bg-brand-accent-orange rounded-xl transition-all text-center">
+                    <i class="fas fa-arrow-left mr-1.5"></i> Voltar a Artigos
+                </a>
+                <a href="../catalogo-completo" class="w-full sm:w-auto px-6 py-3.5 bg-brand-accent-orange text-white hover:bg-brand-accent-blue rounded-xl transition-all text-center">
+                    Visitar o Catálogo da Editora <i class="fas fa-book-open ml-1.5"></i>
+                </a>
+                <a href="mitos-natal-2" class="w-full sm:w-auto px-6 py-3.5 bg-emerald-600 text-white hover:bg-emerald-700 rounded-xl transition-all text-center flex items-center justify-center gap-1.5">
+                    Próximo Artigo <i class="fas fa-arrow-right text-[10px]"></i>
+                </a>
+            </div>
+
+            <!-- SECCÃO DE COMENTÁRIOS ESTILO CUSDIS (PORTUGUÊS, MINIMALISTA, GOOGLE SHEETS AS BACKEND) -->
+            <section class="mt-12 pt-6 border-t border-gray-200">
+                
+                <!-- Título Simples -->
+                <div class="mb-6">
+                    <h4 class="font-sans text-lg font-bold text-gray-800">Comentários</h4>
+                </div>
+
+                <!-- Alerta Superior de Feedback de Erros ou Informações -->
+                <div id="comment-alert" class="hidden mb-4 p-4 rounded-md text-xs font-sans"></div>
+
+                <!-- Formulário Minimalista Cusdis-style -->
+                <form id="comment-form" onsubmit="handleCommentSubmit(event)" class="space-y-4 mb-8">
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <div class="w-full sm:w-1/3">
+                            <input type="text" id="comment-author-name" required placeholder="Nome" class="w-full px-3 py-2 bg-transparent border border-gray-300 text-sm font-sans focus:outline-none focus:border-gray-500 rounded-md transition-colors">
+                        </div>
+                    </div>
+                    <div>
+                        <textarea id="comment-body-text" required rows="4" placeholder="Comentário" class="w-full px-3 py-2 bg-transparent border border-gray-300 text-sm font-sans focus:outline-none focus:border-gray-500 rounded-md transition-colors resize-y"></textarea>
+                    </div>
+                    
+                    <!-- Botão de Envio Simples e Minimalista -->
+                    <div class="flex items-center">
+                        <button type="submit" id="comment-submit-btn" class="w-full sm:w-auto border border-gray-800 text-gray-800 hover:bg-gray-800 hover:text-white transition-colors text-sm font-semibold px-6 py-2.5 rounded-md font-sans text-center">
+                            Enviar
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Div de Carregamento (Loading) -->
+                <div id="comments-loading" class="py-6 text-center text-gray-400">
+                    <i class="fas fa-circle-notch fa-spin text-gray-455 text-xl mb-1"></i>
+                    <p class="text-[10px] font-sans">A carregar comentários...</p>
+                </div>
+
+                <!-- Lista de Comentários Cusdis-style -->
+                <div id="comments-list-container" class="space-y-6 pt-2">
+                    <!-- Gerado de forma ultra-limpa por JS -->
+                </div>
+            </section>
+
+        </article>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <!-- Script de Gestão Inteligente dos Comentários (Sem Firebase, via Google Sheets) -->
+    <script>
+        // 1. O link do formulário Google onde as respostas são submetidas
+        const GOOGLE_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSfa3Q0IRcH04CukIjG2MkiVgWFsUsg2UhxPtZAI7NZaqh7WLw/formResponse";
+        
+        // 2. Os IDs dos campos do seu formulário Google
+        const GOOGLE_ENTRY_NOME = "entry.291667979";       
+        const GOOGLE_ENTRY_COMENTARIO = "entry.1902103085"; 
+        const GOOGLE_ENTRY_PAGINA = "entry.1583473753";     
+
+        // 3. O link do seu Google Sheets (Necessita de estar público como "Qualquer pessoa com o link" -> "Leitor")
+        const GOOGLE_SHEETS_TSV_URL = "https://docs.google.com/spreadsheets/d/1XcepyAixWdIbTaOxalKsJ2--D-SMxf-XPHY-2Lw4hbU/edit?usp=sharing";
+
+        // Função para normalizar os IDs de página de forma uniforme
+        function normalizePageId(id) {
+            if (!id) return "mitos-natal-1";
+            return id.trim()
+                     .toLowerCase()
+                     .replace(/\.html$/, '')
+                     .split('/')
+                     .filter(Boolean)
+                     .pop() || "mitos-natal-1";
+        }
+
+        // ID único deste artigo
+        const rawPageId = window.location.pathname.split('/').pop().replace('.html', '') || 'mitos-natal-1';
+        const pageId = normalizePageId(rawPageId);
+
+        let fallbackComments = [];
+
+        // Carregar Comentários de forma totalmente automática usando a API oficial do Google Visualization
+        async function fetchComments() {
+            const listContainer = document.getElementById('comments-list-container');
+            const loader = document.getElementById('comments-loading');
+
+            if (GOOGLE_SHEETS_TSV_URL.includes("ExemploFolhaDeCalculoPublicada")) {
+                renderComments(fallbackComments);
+                if (loader) loader.classList.add('hidden');
+                return;
+            }
+
+            try {
+                const fetchUrl = getFetchUrl();
+                
+                const response = await fetch(fetchUrl, {
+                    method: "GET",
+                    credentials: "omit",
+                    cache: "no-store"
+                });
+                if (!response.ok) throw new Error("Erro ao obter dados.");
+                
+                const data = await response.text();
+
+                if (data.trim().startsWith('<html') || data.trim().startsWith('<!DOCTYPE') || data.includes('<meta')) {
+                    throw new Error("A folha de cálculo está configurada como Privada no Google Drive.");
+                }
+
+                const parsedComments = parseGVizData(data);
+                
+                syncLocalPendentes(parsedComments);
+                renderComments(parsedComments);
+            } catch (error) {
+                console.warn("Problema ao importar dados do Google Sheets:", error);
+                renderComments(fallbackComments);
+            } finally {
+                if (loader) loader.classList.add('hidden');
+            }
+        }
+
+        function getFetchUrl() {
+            let url = GOOGLE_SHEETS_TSV_URL.trim();
+            const salt = `${Date.now()}_${Math.floor(Math.random() * 100000)}`;
+            
+            if (url.includes('/spreadsheets/d/')) {
+                const matches = url.match(/\/spreadsheets\/d\/([a-zA-Z0-9-_]+)/);
+                if (matches && matches[1]) {
+                    const sheetId = matches[1];
+                    
+                    let gid = '0';
+                    const gidMatches = url.match(/[#?&]gid=([0-9]+)/);
+                    if (gidMatches && gidMatches[1]) {
+                        gid = gidMatches[1];
+                    }
+                    
+                    return `https://docs.google.com/spreadsheets/d/${sheetId}/gviz/tq?gid=${gid}&tqx=out:json&t=${salt}`;
+                }
+            }
+            return url + (url.includes('?') ? '&' : '?') + "t=" + salt;
+        }
+
+        function cleanCompare(str) {
+            if (!str) return "";
+            return str.toLowerCase().replace(/\s+/g, ' ').trim();
+        }
+
+        function syncLocalPendentes(allParsedComments) {
+            let meusPendentes = JSON.parse(localStorage.getItem(`meus_pendentes_${pageId}`) || '[]');
+            if (meusPendentes.length === 0) return;
+
+            const MAX_AGE_MS = 24 * 60 * 60 * 1000;
+
+            const novosPendentes = meusPendentes.filter(pLocal => {
+                const idade = Date.now() - pLocal.timestamp;
+                if (idade > MAX_AGE_MS) return false;
+
+                const aprovadoNaFolha = allParsedComments.some(cSheet => 
+                    cSheet.approved &&
+                    normalizePageId(cSheet.page) === normalizePageId(pLocal.page) && 
+                    cleanCompare(cSheet.name) === cleanCompare(pLocal.name) &&
+                    cleanCompare(cSheet.text) === cleanCompare(pLocal.text)
+                );
+                
+                return !aprovadoNaFolha;
+            });
+
+            localStorage.setItem(`meus_pendentes_${pageId}`, JSON.stringify(novosPendentes));
+        }
+
+        function parseGVizData(responseText) {
+            try {
+                const jsonStart = responseText.indexOf('{');
+                const jsonEnd = responseText.lastIndexOf('}');
+                if (jsonStart === -1 || jsonEnd === -1) return [];
+                
+                const jsonStr = responseText.substring(jsonStart, jsonEnd + 1);
+                const gvizData = JSON.parse(jsonStr);
+                
+                if (!gvizData || !gvizData.table || !gvizData.table.rows) return [];
+                
+                const table = gvizData.table;
+                const cols = table.cols || [];
+                
+                let timestampIdx = cols.findIndex(c => c.label && (c.label.toLowerCase().includes('carimbo') || c.label.toLowerCase().includes('time') || c.label.toLowerCase().includes('data')));
+                let nameIdx = cols.findIndex(c => c.label && (c.label.toLowerCase().includes('nome') || c.label.toLowerCase().includes('autor') || c.label.toLowerCase().includes('user') || c.label.toLowerCase().includes('name')));
+                let commentIdx = cols.findIndex(c => c.label && (c.label.toLowerCase().includes('coment') || c.label.toLowerCase().includes('texto') || c.label.toLowerCase().includes('mensagem') || c.label.toLowerCase().includes('body') || c.label.toLowerCase().includes('comment')));
+                let pageIdx = cols.findIndex(c => c.label && (c.label.toLowerCase().includes('pág') || c.label.toLowerCase().includes('pag') || c.label.toLowerCase().includes('artigo') || c.label.toLowerCase().includes('url') || c.label.toLowerCase().includes('id')));
+                let approvedIdx = cols.findIndex(c => c.label && (c.label.toLowerCase().includes('aprov') || c.label.toLowerCase().includes('status') || c.label.toLowerCase().includes('moder') || c.label.toLowerCase().includes('aceit') || c.label.toLowerCase().includes('visto')));
+
+                if (timestampIdx === -1) timestampIdx = 0;
+                if (nameIdx === -1) nameIdx = 1;
+                if (commentIdx === -1) commentIdx = 2;
+                if (pageIdx === -1) pageIdx = 3;
+                if (approvedIdx === -1) approvedIdx = 4;
+
+                const comments = [];
+                table.rows.forEach(row => {
+                    if (!row.c || row.c.length < 3) return;
+                    
+                    const rawDate = row.c[timestampIdx]?.f || row.c[timestampIdx]?.v || "";
+                    const name = (row.c[nameIdx] && row.c[nameIdx].v !== undefined && row.c[nameIdx].v !== null) ? String(row.c[nameIdx].v).trim() : "Anónimo";
+                    const text = (row.c[commentIdx] && row.c[commentIdx].v !== undefined && row.c[commentIdx].v !== null) ? String(row.c[commentIdx].v).trim() : "";
+                    const page = (row.c[pageIdx] && row.c[pageIdx].v !== undefined && row.c[pageIdx].v !== null) ? String(row.c[pageIdx].v).trim() : "";
+                    const approvedVal = (row.c[approvedIdx] && row.c[approvedIdx].v !== undefined && row.c[approvedIdx].v !== null) ? String(row.c[approvedIdx].v).trim().toLowerCase() : "";
+
+                    const approved = approvedVal === 'sim';
+
+                    let timestamp = Date.now();
+                    if (rawDate) {
+                        if (typeof rawDate === 'string' && rawDate.startsWith('Date(')) {
+                            try {
+                                const match = rawDate.match(/Date\((\d+),(\d+),(\d+)(?:,(\d+),(\d+),(\d+))?\)/);
+                                if (match) {
+                                    const y = parseInt(match[1], 10);
+                                    const m = parseInt(match[2], 10);
+                                    const d = parseInt(match[3], 10);
+                                    const hr = match[4] ? parseInt(match[4], 10) : 0;
+                                    const min = match[5] ? parseInt(match[5], 10) : 0;
+                                    const sec = match[6] ? parseInt(match[6], 10) : 0;
+                                    timestamp = new Date(y, m, d, hr, min, sec).getTime();
+                                }
+                            } catch(e) {}
+                        } else {
+                            timestamp = parseGoogleDate(rawDate);
+                        }
+                    }
+
+                    comments.push({ name, text, timestamp, page, approved });
+                });
+
+                return comments.sort((a, b) => b.timestamp - a.timestamp);
+            } catch (err) {
+                console.error("Falha ao analisar a tabela GViz:", err);
+                return [];
+            }
+        }
+
+        function parseGoogleDate(rawDate) {
+            if (!rawDate) return Date.now();
+            const parts = rawDate.trim().split(/[\s/:\-]/);
+            if (parts.length >= 3) {
+                if (parts[0].length === 4) {
+                    const y = parseInt(parts[0], 10);
+                    const m = parseInt(parts[1], 10) - 1;
+                    const d = parseInt(parts[2], 10);
+                    const hr = parts[3] ? parseInt(parts[3], 10) : 0;
+                    const min = parts[4] ? parseInt(parts[4], 10) : 0;
+                    const sec = parts[5] ? parseInt(parts[5], 10) : 0;
+                    return new Date(y, m, d, hr, min, sec).getTime();
+                } else {
+                    const d = parseInt(parts[0], 10);
+                    const m = parseInt(parts[1], 10) - 1;
+                    const y = parseInt(parts[2], 10);
+                    const hr = parts[3] ? parseInt(parts[3], 10) : 0;
+                    const min = parts[4] ? parseInt(parts[4], 10) : 0;
+                    const sec = parts[5] ? parseInt(parts[5], 10) : 0;
+                    return new Date(y, m, d, hr, min, sec).getTime();
+                }
+            }
+            return Date.now();
+        }
+
+        function renderComments(commentsArray) {
+            const listContainer = document.getElementById('comments-list-container');
+            const loader = document.getElementById('comments-loading');
+            if (loader) loader.classList.add('hidden');
+            listContainer.innerHTML = '';
+
+            const currentPageNormalized = normalizePageId(pageId);
+
+            const activeComments = commentsArray.filter(c => {
+                const commentPageNormalized = normalizePageId(c.page);
+                return commentPageNormalized === currentPageNormalized && c.approved;
+            });
+
+            const meusPendentes = JSON.parse(localStorage.getItem(`meus_pendentes_${pageId}`) || '[]');
+
+            meusPendentes.forEach(p => {
+                if (!activeComments.some(c => cleanCompare(c.text) === cleanCompare(p.text) && cleanCompare(c.name) === cleanCompare(p.name))) {
+                    activeComments.unshift(p);
+                }
+            });
+
+            if (activeComments.length === 0) {
+                listContainer.innerHTML = `
+                    <div class="text-left py-4 font-sans text-gray-400 text-sm italic">
+                        Não existem comentários de momento. Seja o primeiro a comentar.
+                    </div>
+                `;
+                return;
+            }
+
+            activeComments.forEach(comment => {
+                const dateText = formatCustomDate(comment.timestamp);
+                const commentEl = document.createElement('div');
+                commentEl.className = `py-4 border-b border-gray-150 transition-all space-y-1.5`;
+                
+                commentEl.innerHTML = `
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <div class="flex items-center gap-2">
+                            <span class="font-sans font-bold text-gray-800 text-sm">${escapeHtml(comment.name)}</span>
+                            ${comment.isLocalPendente ? '<span class="bg-amber-50 text-amber-800 border border-amber-200 text-[9px] font-bold uppercase tracking-wider px-2 py-0.5 rounded font-sans">Em Aprovação</span>' : ''}
+                        </div>
+                        <span class="text-xs text-gray-400 font-sans">${dateText}</span>
+                    </div>
+                    <div class="text-gray-700 font-sans text-sm leading-relaxed whitespace-pre-wrap">${escapeHtml(comment.text)}</div>
+                `;
+                listContainer.appendChild(commentEl);
+            });
+        }
+
+        async function handleCommentSubmit(event) {
+            event.preventDefault();
+            const btn = document.getElementById('comment-submit-btn');
+            const nameInput = document.getElementById('comment-author-name');
+            const textInput = document.getElementById('comment-body-text');
+
+            const name = nameInput.value.trim();
+            const text = textInput.value.trim();
+
+            if (!name || !text) return;
+
+            btn.disabled = true;
+            btn.textContent = "A enviar...";
+
+            const formData = new FormData();
+            formData.append(GOOGLE_ENTRY_NOME, name);
+            formData.append(GOOGLE_ENTRY_COMENTARIO, text);
+            formData.append(GOOGLE_ENTRY_PAGINA, pageId);
+
+            try {
+                await fetch(GOOGLE_FORM_URL, {
+                    method: 'POST',
+                    body: formData,
+                    mode: 'no-cors'
+                });
+
+                saveLocalPendente({
+                    name,
+                    text,
+                    timestamp: Date.now(),
+                    page: pageId,
+                    approved: false,
+                    isLocalPendente: true
+                });
+
+                showAlert("✨ Comentário submetido com sucesso! Ficará visível assim que for aprovado pela editora.", "bg-emerald-50 text-emerald-800 border border-emerald-150 font-semibold");
+                textInput.value = '';
+                nameInput.value = '';
+            } catch (error) {
+                console.error("Erro na submissão:", error);
+                showAlert("Ocorreu um erro ao submeter o comentário. Tente novamente.", "bg-red-50 text-red-800 border border-red-200");
+            } finally {
+                btn.disabled = false;
+                btn.textContent = "Enviar";
+                fetchComments(); 
+            }
+        }
+
+        function saveLocalPendente(commentObj) {
+            const meusPendentes = JSON.parse(localStorage.getItem(`meus_pendentes_${pageId}`) || '[]');
+            meusPendentes.push(commentObj);
+            localStorage.setItem(`meus_pendentes_${pageId}`, JSON.stringify(meusPendentes));
+        }
+
+        function showAlert(msg, bgClasses) {
+            const alertBox = document.getElementById('comment-alert');
+            if (!alertBox) return;
+            alertBox.className = `p-4 rounded-md text-xs font-sans ${bgClasses}`;
+            alertBox.innerHTML = msg;
+            alertBox.classList.remove('hidden');
+            setTimeout(() => {
+                alertBox.classList.add('hidden');
+            }, 8000);
+        }
+
+        function escapeHtml(text) {
+            if (!text) return '';
+            return text
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;")
+                .replace(/'/g, "&#039;");
+        }
+
+        function formatCustomDate(timestamp) {
+            if (!timestamp) return 'Agora';
+            const diff = Date.now() - timestamp;
+            if (diff < 60000) return 'Agora mesmo';
+            if (diff < 3600000) return `Há ${Math.round(diff / 60000)} min`;
+            if (diff < 86400000) return `Há ${Math.round(diff / 3600000)} horas`;
+            
+            const d = new Date(timestamp);
+            return d.toLocaleDateString('pt-PT', { day: 'numeric', month: 'short', year: 'numeric' });
+        }
+
+        document.addEventListener('DOMContentLoaded', fetchComments);
+    </script>
+
+    <!-- Script 2: Navegação, Menu Mobile, Carrinho e Leitura -->
+    <script>
+        function getPrefix() {
+            const path = window.location.pathname.toLowerCase();
+            if (path.includes('/artigos/') || path.includes('/artigos-individuais/')) {
+                return '../';
+            }
+            return '';
+        }
+
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const backdrop = document.getElementById('menu-backdrop');
+            if (!menu || !backdrop) return;
+            
+            if (menu.classList.contains('translate-x-full')) {
+                backdrop.classList.remove('hidden');
+                setTimeout(() => {
+                    backdrop.classList.remove('opacity-0');
+                    backdrop.classList.add('opacity-100');
+                    menu.classList.remove('translate-x-full');
+                }, 20);
+                document.body.style.overflow = 'hidden'; 
+            } else {
+                menu.classList.add('translate-x-full');
+                backdrop.classList.remove('opacity-100');
+                backdrop.classList.add('opacity-0');
+                setTimeout(() => {
+                    backdrop.classList.add('hidden');
+                }, 300);
+                document.body.style.overflow = ''; 
+            }
+        }
+
+        function adjustAndCleanLinks(placeholderId) {
+            const container = document.getElementById(placeholderId);
+            if (!container) return;
+            const prefix = getPrefix();
+            
+            if (prefix !== '') {
+                container.querySelectorAll('a').forEach(link => {
+                    let href = link.getAttribute('href');
+                    if (href && !href.startsWith('http') && !href.startsWith('https') && !href.startsWith('/') && !href.startsWith('#') && !href.startsWith('javascript:')) {
+                        if (!href.startsWith('../')) {
+                            link.setAttribute('href', prefix + href);
+                        }
+                    }
+                });
+                container.querySelectorAll('img').forEach(img => {
+                    let src = img.getAttribute('src');
+                    if (src && !src.startsWith('http') && !src.startsWith('https') && !src.startsWith('/') && !src.startsWith('../')) {
+                        img.setAttribute('src', prefix + src);
+                    }
+                });
+            }
+
+            container.querySelectorAll('a').forEach(link => {
+                let href = link.getAttribute('href');
+                if (href && !href.startsWith('http') && !href.startsWith('https') && !href.startsWith('javascript:')) {
+                    if (href.endsWith('.html')) {
+                        link.setAttribute('href', href.slice(0, -5));
+                    } else if (href.includes('.html?')) {
+                        link.setAttribute('href', href.replace('.html?', '?'));
+                    } else if (href.includes('.html#')) {
+                        link.setAttribute('href', href.replace('.html#', '#'));
+                    }
+                }
+            });
+        }
+
+        function getSafePath(file) {
+            const currentUrl = window.location.href;
+            if (currentUrl.startsWith('blob:') || currentUrl.startsWith('file:')) return file; 
+            try { 
+                const baseUrl = window.location.origin + window.location.pathname.substring(0, window.location.pathname.lastIndexOf('/') + 1);
+                return new URL(file, baseUrl).href; 
+            } catch (e) { return file; }
+        }
+
+        async function loadComponents() {
+            const prefix = getPrefix();
+            try {
+                let navResp = await fetch(getSafePath(prefix + 'menu') + '?v=1.0.3');
+                if (!navResp.ok) {
+                    navResp = await fetch(getSafePath(prefix + 'menu.html') + '?v=1.0.3');
+                }
+                if (navResp.ok) {
+                    document.getElementById('nav-placeholder').innerHTML = await navResp.text();
+                    adjustAndCleanLinks('nav-placeholder');
+                }
+
+                let footResp = await fetch(getSafePath(prefix + 'rodape') + '?v=1.0.3');
+                if (!footResp.ok) {
+                    footResp = await fetch(getSafePath(prefix + 'rodape.html') + '?v=1.0.3');
+                }
+                if (footResp.ok) {
+                    document.getElementById('footer-placeholder').innerHTML = await footResp.text();
+                    adjustAndCleanLinks('footer-placeholder');
+                }
+
+                updateCartUI();
+            } catch (e) { 
+                console.warn("Modo offline."); 
+            }
+        }
+
+        function updateCartUI() {
+            const items = JSON.parse(localStorage.getItem('cartItems') || '[]');
+            const total = items.reduce((s, i) => s + i.quantity, 0);
+            document.querySelectorAll('#cart-count, #cart-count-mobile').forEach(el => {
+                if (el) { 
+                    el.textContent = total; 
+                    el.classList.toggle('opacity-0', total === 0); 
+                }
+            });
+        }
+
+        function calculateReadingTime() {
+            const contentElement = document.getElementById('article-content');
+            const readingTimeElement = document.getElementById('reading-time');
+            if (!contentElement || !readingTimeElement) return;
+
+            const text = contentElement.innerText || contentElement.textContent;
+            const words = text.trim().split(/\s+/).filter(word => word.length > 0).length;
+            const readingTime = Math.ceil(words / 200);
+            readingTimeElement.textContent = readingTime;
+        }
+
+        // Monitorização de Scroll para a Barra de Progresso Superior e Percentagem Flutuante
+        window.addEventListener('scroll', () => {
+            const winScroll = window.scrollY || document.documentElement.scrollTop || document.body.scrollTop;
+            const targetEl = document.getElementById('author-section');
+            let scrolled = 0;
+            
+            if (targetEl) {
+                const elementOffsetTop = targetEl.getBoundingClientRect().top + window.scrollY;
+                const winHeight = window.innerHeight || document.documentElement.clientHeight;
+                const maxScroll = elementOffsetTop - winHeight + 100;
+                
+                if (maxScroll > 0) {
+                    scrolled = Math.round((winScroll / maxScroll) * 100);
+                } else {
+                    scrolled = 100;
+                }
+            } else {
+                const docHeight = Math.max(
+                    document.body.scrollHeight, 
+                    document.documentElement.scrollHeight,
+                    document.body.offsetHeight, 
+                    document.documentElement.offsetHeight,
+                    document.body.clientHeight, 
+                    document.documentElement.clientHeight
+                );
+                const winHeight = window.innerHeight || document.documentElement.clientHeight;
+                const totalScrollable = docHeight - winHeight;
+                if (totalScrollable > 0) {
+                    scrolled = Math.round((winScroll / totalScrollable) * 100);
+                }
+            }
+            
+            if (scrolled > 100) scrolled = 100;
+            if (scrolled < 0) scrolled = 0;
+
+            const progressBar = document.getElementById('scroll-progress-bar');
+            if (progressBar) {
+                progressBar.style.width = scrolled + '%';
+            }
+
+            const scrollPercentageText = document.getElementById('scroll-percentage-text');
+            if (scrollPercentageText) {
+                scrollPercentageText.textContent = scrolled + '%';
+            }
+
+            const scrollPercentageDiv = document.getElementById('scroll-percentage');
+            if (scrollPercentageDiv) {
+                if (winScroll > 150) {
+                    scrollPercentageDiv.classList.remove('opacity-0');
+                    scrollPercentageDiv.classList.add('opacity-100');
+                } else {
+                    scrollPercentageDiv.classList.remove('opacity-100');
+                    scrollPercentageDiv.classList.add('opacity-0');
+                }
+            }
+        });
+
+        document.addEventListener('DOMContentLoaded', () => {
+            loadComponents();
+            calculateReadingTime();
+        });
+    </script>
+    <script>
+(function () {
+  var box = document.getElementById('audio-player');
+  if (!box) return;
+  var synth = window.speechSynthesis;
+  if (!synth || typeof SpeechSynthesisUtterance === 'undefined') { box.style.display = 'none'; return; }
+
+  var btn = document.getElementById('audio-play-btn');
+  var icon = document.getElementById('audio-play-icon');
+  var status = document.getElementById('audio-status');
+  var bar = document.getElementById('audio-progress');
+  var speedSel = document.getElementById('audio-speed');
+  var chunks = [], idx = 0, playing = false, voice = null, token = 0;
+
+  function collectText() {
+    var out = [];
+    var h1 = document.querySelector('article h1');
+    if (h1) out.push(h1.innerText.trim() + '.');
+    var content = document.getElementById('article-content');
+    if (!content) return out;
+    content.querySelectorAll('h3, p, blockquote').forEach(function (el) {
+      var t;
+      if (el.tagName === 'H3') {
+        t = Array.prototype.map.call(el.querySelectorAll('span'), function (s) { return s.innerText.trim(); }).join('. ');
+      } else {
+        t = el.innerText;
+      }
+      t = (t || '').replace(/[•]/g, '').replace(/\s+/g, ' ').trim();
+      if (t) out.push(/[.!?…:»"]$/.test(t) ? t : t + '.');
+    });
+    return out;
+  }
+
+  function toChunks(paragraphs) {
+    var res = [];
+    paragraphs.forEach(function (p) {
+      var sentences = p.match(/[^.!?…]+[.!?…]*["»”)]*\s*/g) || [p];
+      var cur = '';
+      sentences.forEach(function (s) {
+        if ((cur + s).length > 200 && cur) { res.push(cur.trim()); cur = ''; }
+        cur += s;
+        while (cur.length > 260) {
+          var cut = cur.lastIndexOf(',', 240);
+          if (cut < 80) cut = cur.lastIndexOf(' ', 240);
+          if (cut < 1) break;
+          res.push(cur.slice(0, cut + 1).trim());
+          cur = cur.slice(cut + 1);
+        }
+      });
+      if (cur.trim()) res.push(cur.trim());
+    });
+    return res;
+  }
+
+  function pickVoice() {
+    var vs = synth.getVoices();
+    voice = vs.filter(function (v) { return /^pt[-_]PT/i.test(v.lang); })[0]
+         || vs.filter(function (v) { return /^pt/i.test(v.lang); })[0] || null;
+  }
+  pickVoice();
+  if (synth.onvoiceschanged !== undefined) synth.onvoiceschanged = pickVoice;
+
+  function minutesLeft() {
+    var words = 0;
+    for (var i = idx; i < chunks.length; i++) words += chunks[i].split(/\s+/).length;
+    var rate = parseFloat(speedSel.value) || 1;
+    return Math.max(1, Math.ceil(words / (160 * rate)));
+  }
+
+  function update() {
+    bar.max = Math.max(1, chunks.length);
+    bar.value = idx;
+    if (playing) status.textContent = 'A ouvir · ' + minutesLeft() + ' min';
+    else if (idx === 0) status.textContent = 'Ouvir o artigo · ' + minutesLeft() + ' min';
+    else status.textContent = 'Em pausa · ' + minutesLeft() + ' min';
+    icon.className = playing ? 'fas fa-pause text-sm' : 'fas fa-play text-sm ml-0.5';
+    btn.setAttribute('aria-label', playing ? 'Pausar' : 'Ouvir o artigo');
+  }
+
+  function speak() {
+    if (!playing) return;
+    if (idx >= chunks.length) { playing = false; idx = 0; update(); return; }
+    var my = token;
+    var u = new SpeechSynthesisUtterance(chunks[idx]);
+    u.lang = voice ? voice.lang : 'pt-PT';
+    if (voice) u.voice = voice;
+    u.rate = parseFloat(speedSel.value) || 1;
+    u.onend = function () { if (my !== token || !playing) return; idx++; update(); speak(); };
+    u.onerror = function (e) {
+      if (my !== token) return;
+      if (e && (e.error === 'interrupted' || e.error === 'canceled')) return;
+      playing = false; update();
+    };
+    synth.speak(u);
+  }
+
+  // Cancela e retoma na frase actual (evita as falhas de pause/resume em Android e Chrome)
+  function restart() {
+    token++;
+    synth.cancel();
+    update();
+    if (playing) setTimeout(speak, 60);
+  }
+
+  btn.addEventListener('click', function () {
+    playing = !playing;
+    restart();
+  });
+  speedSel.addEventListener('change', restart);
+  bar.addEventListener('input', function () {
+    idx = parseInt(bar.value, 10) || 0;
+    restart();
+  });
+  window.addEventListener('pagehide', function () { synth.cancel(); });
+
+  chunks = toChunks(collectText());
+  update();
+})();
+    </script>
+</body>
+</html>
